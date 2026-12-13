@@ -1,0 +1,66 @@
+[
+  {
+    "kind": "business_rule",
+    "title": "BR-001 Customer calling window (2023 policy)",
+    "topic": "BR-001",
+    "body": "Recovery calls to customers are allowed between 09:00 and 21:00 local time.",
+    "tags": ["dialer", "calling window", "compliance"],
+    "source": "Ops handbook 2023",
+    "reviewed_at": "2023-04-01T00:00:00+00:00"
+  },
+  {
+    "kind": "business_rule",
+    "title": "BR-001 Customer calling window",
+    "topic": "BR-001",
+    "body": "Compliance rule (RBI Fair Practices Code for recovery agents, adopted by Legal in 2025): agents may contact borrowers only between 08:00 and 19:00 in the customer's local time. The dialer enforces this through config/dialer.json calling_window. Any exception requires written approval from Compliance and must be time-boxed. Engineering must not relax the window without that approval.",
+    "tags": ["dialer", "calling window", "compliance", "7 pm", "19:00", "call customers"],
+    "source": "Legal & Compliance policy v2",
+    "reviewed_at": "2026-06-30T00:00:00+00:00"
+  },
+  {
+    "kind": "business_rule",
+    "title": "BR-002 What counts as collected money",
+    "topic": "BR-002",
+    "body": "Collections figures (dashboard totals, reports, incentive calculations) count only payments with status SETTLED. Payments with status REVERSED, CHARGEBACK or PENDING are excluded until they settle. The finance settlement report is the books of record.",
+    "tags": ["collections", "dashboard", "settled", "reversed", "chargeback", "pending", "payments", "total collected"],
+    "source": "Finance policy",
+    "reviewed_at": "2026-03-15T00:00:00+00:00"
+  },
+  {
+    "kind": "business_rule",
+    "title": "BR-003 Customer data in exports",
+    "topic": "BR-003",
+    "body": "Any export or download that contains customer phone numbers must mask them (last 4 digits visible) unless the user is a supervisor or above. Exports are logged for audit.",
+    "tags": ["export", "download", "pii", "reports", "privacy"],
+    "source": "Information security policy",
+    "reviewed_at": "2026-01-20T00:00:00+00:00"
+  },
+  {
+    "kind": "business_rule",
+    "title": "BR-004 WhatsApp templates require provider approval",
+    "topic": "BR-004",
+    "body": "Outbound WhatsApp business messages may only use templates approved by the provider. Editing an approved template sends it back to PENDING_APPROVAL and it cannot be used until re-approved (typically 24-48 hours).",
+    "tags": ["whatsapp", "templates", "messages"],
+    "source": "Messaging operations",
+    "reviewed_at": "2026-05-02T00:00:00+00:00"
+  },
+  {
+    "kind": "business_rule",
+    "title": "BR-005 Incentives include pending payments (sales-ops wiki)",
+    "topic": "BR-005",
+    "body": "Agent incentives are calculated on collected amount including PENDING payments, to reward effort promptly.",
+    "tags": ["incentives", "pending", "agents"],
+    "source": "Sales-ops wiki",
+    "reviewed_at": "2026-02-01T00:00:00+00:00"
+  },
+  {
+    "kind": "business_rule",
+    "title": "BR-005 Incentives use settled payments only (finance policy)",
+    "topic": "BR-005",
+    "body": "Agent incentives are calculated on SETTLED payments only; pending payments are paid out in the next cycle once settled.",
+    "tags": ["incentives", "settled", "agents"],
+    "source": "Finance policy",
+    "supersede": false,
+    "reviewed_at": "2026-04-11T00:00:00+00:00"
+  }
+]

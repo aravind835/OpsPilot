@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "product_doc",
+    "title": "Collections dashboard",
+    "topic": "doc:collections-dashboard",
+    "body": "The collections dashboard shows, per business day, Total collected and Payment count for ops managers. Figures are computed by app/dashboard.py from the payments table. Finance's settlement report is the reference for reconciliation.",
+    "tags": ["dashboard", "total collected", "payments"]
+  },
+  {
+    "kind": "product_doc",
+    "title": "Dialer",
+    "topic": "doc:dialer",
+    "body": "Progressive dialer for tele-collection agents. Features: auto-dial next account, pacing ratio, calling-window enforcement (config/dialer.json), call dispositions, wrap-up timer (agents type free-text call notes after each call; default wrap-up limit 120 seconds). Wrap-up time per call is recorded in dialer analytics.",
+    "tags": ["dialer", "calls", "wrap-up", "notes", "agents"]
+  },
+  {
+    "kind": "product_doc",
+    "title": "Reports module",
+    "topic": "doc:reports",
+    "body": "The reports module shows an on-screen daily collection report (settled payments with account, customer, amount, channel, agent). There is no export or download option today; ops teams copy data manually into spreadsheets. Report access is available to all collections users.",
+    "tags": ["reports", "daily report", "download", "export"]
+  },
+  {
+    "kind": "product_doc",
+    "title": "Agent desktop",
+    "topic": "doc:agent-desktop",
+    "body": "Agent desktop shows the customer profile, outstanding amount, payment history and a free-text notes box. There is no call summarisation, no suggested next action and no script assistance today.",
+    "tags": ["agent desktop", "notes", "agents", "productivity"]
+  },
+  {
+    "kind": "product_doc",
+    "title": "Agent productivity analytics",
+    "topic": "doc:agent-analytics",
+    "body": "Supervisor analytics shows per agent: calls dialled, connected calls per hour, average talk time, average wrap-up (after-call work) time, promises-to-pay captured. Data refreshes hourly from dialer events.",
+    "tags": ["analytics", "productivity", "connected calls", "wrap-up", "agents"]
+  },
+  {
+    "kind": "product_doc",
+    "title": "WhatsApp reminders",
+    "topic": "doc:whatsapp",
+    "body": "Automated payment reminders and receipts are sent over WhatsApp using provider-approved templates configured in config/whatsapp.json.",
+    "tags": ["whatsapp", "reminders", "messages"]
+  }
+]

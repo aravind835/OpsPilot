@@ -1,0 +1,23 @@
+[
+  {
+    "kind": "resolved_bug",
+    "title": "BUG-112 Dashboard double-counted payments after webhook retries",
+    "topic": "BUG-112",
+    "body": "Symptom: Total collected higher than finance for days with gateway outages. Root cause: payment webhook retries inserted duplicate payment rows. Fix: idempotency key on payment id. Lesson: when dashboard is higher than finance, compare row-level data for duplicates and non-settled statuses.",
+    "tags": ["dashboard", "total collected", "duplicates", "webhook"]
+  },
+  {
+    "kind": "resolved_bug",
+    "title": "BUG-087 Dialer slow to fetch next account",
+    "topic": "BUG-087",
+    "body": "Symptom: agents waited 5-8 seconds between calls. Root cause: missing index on call_attempts.account_id. Fix: added index; p95 dropped from 6s to 300ms. Lesson: check dialer.latency logs and query plans first.",
+    "tags": ["dialer", "slow", "latency", "performance"]
+  },
+  {
+    "kind": "resolved_bug",
+    "title": "BUG-131 Customers not receiving WhatsApp reminders",
+    "topic": "BUG-131",
+    "body": "Symptom: reminders stopped. Root cause: not a code defect; the template was edited and went back to provider approval. Resolution: operations re-submitted the template; messaging resumed after approval. Lesson: check whatsapp.send errors and template status before touching code.",
+    "tags": ["whatsapp", "messages", "not receiving", "template"]
+  }
+]

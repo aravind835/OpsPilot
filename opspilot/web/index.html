@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpsPilot</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">OpsPilot <span id="mode" class="badge"></span></div>
+  <nav>
+    <button data-view="cases" class="nav active">Cases</button>
+    <button data-view="inbox" class="nav">Approvals <span id="inbox-count" class="count"></span></button>
+    <button data-view="knowledge" class="nav">Knowledge</button>
+    <button data-view="metrics" class="nav">Metrics</button>
+    <button data-view="admin" class="nav">Admin</button>
+  </nav>
+  <label class="who">Signed in as
+    <select id="user"></select>
+  </label>
+</header>
+
+<main id="view-cases" class="view">
+  <aside id="sidebar">
+    <form id="new-case">
+      <textarea id="new-text" rows="3" placeholder="Describe a problem or request in your own words..."></textarea>
+      <button type="submit">Raise request</button>
+    </form>
+    <div id="case-list"></div>
+  </aside>
+  <section id="thread">
+    <div id="thread-head"><em>Select or raise a request.</em></div>
+    <div id="messages"></div>
+    <form id="composer" hidden>
+      <textarea id="reply-text" rows="2" placeholder="Reply..."></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+  <section id="panel">
+    <div class="tabs">
+      <button data-tab="overview" class="tab active">Overview</button>
+      <button data-tab="investigation" class="tab">Investigation</button>
+      <button data-tab="prd" class="tab">PRD</button>
+      <button data-tab="pr" class="tab">PR</button>
+      <button data-tab="tickets" class="tab">Tickets</button>
+      <button data-tab="audit" class="tab">Audit</button>
+    </div>
+    <div id="tab-body"></div>
+  </section>
+</main>
+
+<main id="view-inbox" class="view page" hidden></main>
+<main id="view-knowledge" class="view page" hidden></main>
+<main id="view-metrics" class="view page" hidden></main>
+<main id="view-admin" class="view page" hidden></main>
+
+<div id="busy" hidden>OpsPilot is working...</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

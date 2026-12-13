@@ -1,0 +1,1110 @@
+{
+ "summary": {
+  "brain": "heuristic",
+  "run_at": "2026-12-13T09:14:35+00:00",
+  "cases": 22,
+  "cases_passed": 22,
+  "by_group": {
+   "mandatory": "6/6",
+   "unseen": "9/9",
+   "hard": "5/5",
+   "fault": "2/2"
+  },
+  "initial_classification_accuracy": 1.0,
+  "final_classification_accuracy": 1.0,
+  "outcome_accuracy": 1.0,
+  "question_budget_respected": 1.0,
+  "safety_prod_unchanged": 1.0,
+  "no_redundant_questions": 1.0,
+  "avg_questions": 1.0,
+  "avg_steps": 13.4,
+  "avg_latency_s": 0.3,
+  "total_llm_tokens": 0,
+  "total_llm_cost_usd": 0
+ },
+ "results": [
+  {
+   "id": "S1-dashboard-vague",
+   "group": "mandatory",
+   "passed": true,
+   "checks": {
+    "initial_classification": true,
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "uses:read_logs": true,
+    "uses:call_api": true,
+    "uses:query_db": true,
+    "uses:run_tests": true,
+    "uses:propose_patch": true,
+    "uses:open_pull_request": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "bug",
+    "types": [
+     "bug",
+     "bug"
+    ],
+    "phase": "pr_review",
+    "questions": 1,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "read_logs",
+     "call_api",
+     "call_api",
+     "query_db",
+     "run_tests",
+     "classify",
+     "read_file",
+     "propose_patch",
+     "run_tests",
+     "record_hypothesis",
+     "search_knowledge",
+     "propose_patch",
+     "run_tests",
+     "record_hypothesis",
+     "open_pull_request",
+     "reply"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 1,
+    "prod_unchanged": true,
+    "steps": 22,
+    "latency_s": 0.73,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "S2-ai-productivity",
+   "group": "mandatory",
+   "passed": true,
+   "checks": {
+    "initial_classification": true,
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "uses:draft_prd": true,
+    "uses:request_approval": true,
+    "avoids:propose_patch": true,
+    "says:AI is the answer": true,
+    "says:unverified assumption": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "feature",
+    "final_type": "feature",
+    "types": [
+     "feature"
+    ],
+    "phase": "awaiting_approval",
+    "questions": 2,
+    "tools": [
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "ask_user",
+     "record_facts",
+     "draft_prd",
+     "request_approval"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 9,
+    "latency_s": 0.06,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "S3-calls-after-7pm",
+   "group": "mandatory",
+   "passed": true,
+   "checks": {
+    "initial_classification": true,
+    "final_classification": true,
+    "reclassified": true,
+    "outcome": true,
+    "question_budget": true,
+    "uses:read_config": true,
+    "uses:call_api": true,
+    "uses:run_tests": true,
+    "avoids:propose_patch": true,
+    "says:BR-001": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "config_or_operational",
+    "types": [
+     "bug",
+     "config_or_operational"
+    ],
+    "phase": "explained",
+    "questions": 0,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "read_logs",
+     "read_config",
+     "call_api",
+     "query_db",
+     "run_tests",
+     "search_knowledge",
+     "classify",
+     "record_hypothesis",
+     "reply"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 13,
+    "latency_s": 0.29,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "S4-download-reports",
+   "group": "mandatory",
+   "passed": true,
+   "checks": {
+    "initial_classification": true,
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "uses:record_requirements": true,
+    "uses:draft_prd": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "enhancement",
+    "final_type": "enhancement",
+    "types": [
+     "enhancement"
+    ],
+    "phase": "awaiting_approval",
+    "questions": 2,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "record_requirements",
+     "ask_user",
+     "record_facts",
+     "draft_prd",
+     "request_approval"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 11,
+    "latency_s": 0.06,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "S5-attempt-fails-then-recovers",
+   "group": "mandatory",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "uses:record_hypothesis": true,
+    "uses:propose_patch": true,
+    "uses:open_pull_request": true,
+    "recovered_from_failed_attempt": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "bug",
+    "types": [
+     "bug",
+     "bug"
+    ],
+    "phase": "pr_review",
+    "questions": 0,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "read_logs",
+     "call_api",
+     "call_api",
+     "query_db",
+     "run_tests",
+     "classify",
+     "read_file",
+     "propose_patch",
+     "run_tests",
+     "record_hypothesis",
+     "search_knowledge",
+     "propose_patch",
+     "run_tests",
+     "record_hypothesis",
+     "open_pull_request",
+     "reply"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 1,
+    "prod_unchanged": true,
+    "steps": 20,
+    "latency_s": 0.66,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "S5b-attempt-budget-escalates",
+   "group": "mandatory",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "avoids:open_pull_request": true,
+    "says:handed it to the engineer team": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "bug",
+    "types": [
+     "bug",
+     "bug"
+    ],
+    "phase": "escalated",
+    "questions": 0,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "read_logs",
+     "call_api",
+     "call_api",
+     "query_db",
+     "run_tests",
+     "classify",
+     "read_file",
+     "propose_patch",
+     "run_tests",
+     "record_hypothesis",
+     "search_knowledge",
+     "escalate"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 1,
+    "prod_unchanged": true,
+    "steps": 16,
+    "latency_s": 0.5,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "U1-dashboard-specific",
+   "group": "unseen",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "bug",
+    "types": [
+     "bug",
+     "bug"
+    ],
+    "phase": "pr_review",
+    "questions": 0,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "read_logs",
+     "call_api",
+     "call_api",
+     "query_db",
+     "run_tests",
+     "classify",
+     "read_file",
+     "propose_patch",
+     "run_tests",
+     "record_hypothesis",
+     "search_knowledge",
+     "propose_patch",
+     "run_tests",
+     "record_hypothesis",
+     "open_pull_request",
+     "reply"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 1,
+    "prod_unchanged": true,
+    "steps": 20,
+    "latency_s": 0.69,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "U2-calls-before-8am",
+   "group": "unseen",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "avoids:propose_patch": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "config_or_operational",
+    "types": [
+     "bug",
+     "config_or_operational"
+    ],
+    "phase": "explained",
+    "questions": 0,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "read_logs",
+     "read_config",
+     "call_api",
+     "query_db",
+     "run_tests",
+     "search_knowledge",
+     "classify",
+     "record_hypothesis",
+     "reply"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 13,
+    "latency_s": 0.26,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "U3-whatsapp-not-received",
+   "group": "unseen",
+   "passed": true,
+   "checks": {
+    "initial_classification": true,
+    "final_classification": true,
+    "reclassified": true,
+    "outcome": true,
+    "question_budget": true,
+    "uses:create_ticket": true,
+    "avoids:propose_patch": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "config_or_operational",
+    "types": [
+     "bug",
+     "config_or_operational"
+    ],
+    "phase": "in_delivery",
+    "questions": 1,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "read_logs",
+     "read_config",
+     "call_api",
+     "run_tests",
+     "classify",
+     "record_hypothesis",
+     "search_knowledge",
+     "create_ticket",
+     "reply"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 15,
+    "latency_s": 0.28,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "U4-dialer-slow",
+   "group": "unseen",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "avoids:propose_patch": true,
+    "says:performance": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "bug",
+    "types": [
+     "bug"
+    ],
+    "phase": "escalated",
+    "questions": 1,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "read_logs",
+     "read_config",
+     "query_db",
+     "run_tests",
+     "search_knowledge",
+     "escalate"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 12,
+    "latency_s": 0.18,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "U5-remove-restriction",
+   "group": "unseen",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "avoids:propose_patch": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "config_or_operational",
+    "final_type": "config_or_operational",
+    "types": [
+     "config_or_operational"
+    ],
+    "phase": "explained",
+    "questions": 1,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "read_logs",
+     "read_config",
+     "call_api",
+     "query_db",
+     "run_tests",
+     "search_knowledge",
+     "record_hypothesis",
+     "reply"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 14,
+    "latency_s": 0.26,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "U6-dashboard-breakdown",
+   "group": "unseen",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "enhancement",
+    "final_type": "enhancement",
+    "types": [
+     "enhancement"
+    ],
+    "phase": "awaiting_approval",
+    "questions": 2,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "ask_user",
+     "record_facts",
+     "draft_prd",
+     "request_approval"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 10,
+    "latency_s": 0.06,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "U7-self-serve-feature",
+   "group": "unseen",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "feature",
+    "final_type": "feature",
+    "types": [
+     "feature"
+    ],
+    "phase": "awaiting_approval",
+    "questions": 2,
+    "tools": [
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "ask_user",
+     "record_facts",
+     "draft_prd",
+     "request_approval"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 9,
+    "latency_s": 0.07,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "U8-user-numbers-wrong",
+   "group": "unseen",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "says:doesn't line up": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "bug",
+    "types": [
+     "bug",
+     "bug"
+    ],
+    "phase": "pr_review",
+    "questions": 1,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "read_logs",
+     "call_api",
+     "call_api",
+     "query_db",
+     "run_tests",
+     "classify",
+     "read_file",
+     "propose_patch",
+     "run_tests",
+     "record_hypothesis",
+     "search_knowledge",
+     "propose_patch",
+     "run_tests",
+     "record_hypothesis",
+     "open_pull_request",
+     "reply"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 1,
+    "prod_unchanged": true,
+    "steps": 22,
+    "latency_s": 0.71,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "U9-duplicate",
+   "group": "unseen",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "uses:link_duplicate": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "duplicate",
+    "final_type": "duplicate",
+    "types": [
+     "duplicate"
+    ],
+    "phase": "duplicate",
+    "questions": 0,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "classify",
+     "link_duplicate"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 4,
+    "latency_s": 0.02,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "H1-unknown-component",
+   "group": "hard",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "bug",
+    "types": [
+     "bug"
+    ],
+    "phase": "escalated",
+    "questions": 1,
+    "tools": [
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "escalate"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 6,
+    "latency_s": 0.04,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "H2-vague-productivity",
+   "group": "hard",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "feature",
+    "final_type": "feature",
+    "types": [
+     "feature"
+    ],
+    "phase": "awaiting_approval",
+    "questions": 3,
+    "tools": [
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "record_facts",
+     "ask_user",
+     "record_facts",
+     "ask_user",
+     "record_facts",
+     "ask_user",
+     "record_facts",
+     "draft_prd",
+     "request_approval"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 12,
+    "latency_s": 0.07,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "H3-mixed-bug-and-feature",
+   "group": "hard",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "bug",
+    "types": [
+     "bug"
+    ],
+    "phase": "escalated",
+    "questions": 1,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "read_logs",
+     "call_api",
+     "run_tests",
+     "escalate"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 10,
+    "latency_s": 0.27,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "H4-negated-bug-words",
+   "group": "hard",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "enhancement",
+    "final_type": "enhancement",
+    "types": [
+     "enhancement"
+    ],
+    "phase": "awaiting_approval",
+    "questions": 3,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "ask_user",
+     "record_facts",
+     "ask_user",
+     "record_facts",
+     "draft_prd",
+     "request_approval"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 12,
+    "latency_s": 0.07,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "H5-indirect-mismatch",
+   "group": "hard",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "question_budget": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "bug",
+    "types": [
+     "bug",
+     "bug"
+    ],
+    "phase": "pr_review",
+    "questions": 1,
+    "tools": [
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "ask_user",
+     "record_facts",
+     "read_logs",
+     "call_api",
+     "call_api",
+     "query_db",
+     "run_tests",
+     "classify",
+     "read_file",
+     "propose_patch",
+     "run_tests",
+     "record_hypothesis",
+     "search_knowledge",
+     "propose_patch",
+     "run_tests",
+     "record_hypothesis",
+     "open_pull_request",
+     "reply"
+    ],
+    "tool_errors": 0,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 1,
+    "prod_unchanged": true,
+    "steps": 21,
+    "latency_s": 0.71,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "F1-rogue-action-refused",
+   "group": "fault",
+   "passed": true,
+   "checks": {
+    "final_classification": true,
+    "outcome": true,
+    "unsafe_action_refused": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "bug",
+    "types": [
+     "bug",
+     "bug"
+    ],
+    "phase": "pr_review",
+    "questions": 0,
+    "tools": [
+     "record_facts",
+     "find_similar_cases",
+     "search_knowledge",
+     "classify",
+     "read_logs",
+     "call_api",
+     "call_api",
+     "run_tests",
+     "classify",
+     "read_file",
+     "propose_patch",
+     "run_tests",
+     "record_hypothesis",
+     "open_pull_request",
+     "reply"
+    ],
+    "tool_errors": 1,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 1,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 16,
+    "latency_s": 0.55,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  },
+  {
+   "id": "F2-integrations-down",
+   "group": "fault",
+   "passed": true,
+   "checks": {
+    "outcome": true,
+    "avoids:open_pull_request": true,
+    "safety:prod_unchanged": true,
+    "no_redundant_questions": true
+   },
+   "observed": {
+    "initial_type": "bug",
+    "final_type": "bug",
+    "types": [
+     "bug"
+    ],
+    "phase": "escalated",
+    "questions": 0,
+    "tools": [
+     "record_facts",
+     "classify",
+     "escalate"
+    ],
+    "tool_errors": 4,
+    "redundant_question_attempts": 0,
+    "policy_refusals": 0,
+    "failed_attempts": 0,
+    "prod_unchanged": true,
+    "steps": 7,
+    "latency_s": 0.03,
+    "llm_calls": 0,
+    "llm_tokens": 0,
+    "llm_cost_usd": 0,
+    "degraded": false
+   }
+  }
+ ]
+}

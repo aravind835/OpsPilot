@@ -1,0 +1,16 @@
+{
+  "provider": "meta-cloud",
+  "sender_id": "collections-bot",
+  "templates": {
+    "payment_reminder": {
+      "status": "PENDING_APPROVAL",
+      "language": "en",
+      "last_edited": "2026-12-08"
+    },
+    "payment_receipt": {
+      "status": "APPROVED",
+      "language": "en",
+      "last_edited": "2026-09-14"
+    }
+  }
+}

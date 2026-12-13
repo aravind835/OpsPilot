@@ -1,0 +1,16 @@
+[
+  {
+    "kind": "runbook",
+    "title": "Runbook: WhatsApp template pending approval",
+    "topic": "runbook:whatsapp-template",
+    "body": "Owner: messaging operations (admin role). Steps: 1) confirm template status in provider console; 2) if PENDING_APPROVAL after an edit, either revert to the last approved version or wait for approval; 3) notify collections ops of the expected restoration time. Engineering change is not required.",
+    "tags": ["whatsapp", "template", "operations"]
+  },
+  {
+    "kind": "runbook",
+    "title": "Runbook: calling window exception request",
+    "topic": "runbook:calling-window",
+    "body": "Calling window changes need written Compliance approval (BR-001). Raise an exception request with business justification, affected portfolio, dates and customer-consent basis. If approved, operations updates config/dialer.json through the change-management process; the AI agent must not edit it.",
+    "tags": ["dialer", "calling window", "exception", "compliance"]
+  }
+]

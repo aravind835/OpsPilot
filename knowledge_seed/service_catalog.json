@@ -1,0 +1,62 @@
+[
+  {
+    "component": "collection dashboard",
+    "aliases": ["collection dashboard", "collections dashboard", "dashboard", "total collected", "collection numbers", "collected amount", "collection total"],
+    "description": "Daily collection totals for ops managers.",
+    "code": ["app/dashboard.py"],
+    "tests": "test_dashboard",
+    "config": [],
+    "log_pattern": "dashboard|payments\\.webhook|finance\\.settlement",
+    "api": {"name": "dashboard.summary", "params": {"day": "date"}, "field": "total_collected"},
+    "reference_api": {"name": "finance.settled_total", "params": {"day": "date"}, "field": "settled_total"},
+    "table": "payments",
+    "diagnostic_sql": "SELECT status, COUNT(*) AS n, ROUND(SUM(amount), 2) AS amount FROM payments WHERE date(paid_at) = :date GROUP BY status",
+    "owner_role": "engineer"
+  },
+  {
+    "component": "dialer",
+    "aliases": ["dialer", "dialler", "call customers", "calling", "calls", "call"],
+    "description": "Outbound progressive dialer and calling-window enforcement.",
+    "code": ["app/dialer.py"],
+    "tests": "test_dialer",
+    "config": ["config/dialer.json"],
+    "log_pattern": "dialer",
+    "api": {"name": "dialer.can_call", "params": {"local_time": "time_of_day"}, "field": "allowed"},
+    "table": "call_attempts",
+    "diagnostic_sql": "SELECT outcome, blocked_reason, COUNT(*) AS n FROM call_attempts GROUP BY outcome, blocked_reason",
+    "owner_role": "engineer"
+  },
+  {
+    "component": "whatsapp reminders",
+    "aliases": ["whatsapp", "whats app", "reminder messages", "reminders"],
+    "description": "WhatsApp payment reminders and receipts.",
+    "code": ["app/whatsapp.py"],
+    "tests": "test_whatsapp_reports",
+    "config": ["config/whatsapp.json"],
+    "log_pattern": "whatsapp",
+    "api": {"name": "whatsapp.template_status", "params": {}},
+    "owner_role": "admin"
+  },
+  {
+    "component": "reports",
+    "aliases": ["report", "reports", "daily report", "download reports"],
+    "description": "On-screen daily collection report.",
+    "code": ["app/reports.py"],
+    "tests": "test_whatsapp_reports",
+    "config": [],
+    "log_pattern": "reports",
+    "api": {"name": "reports.daily", "params": {"day": "date"}},
+    "table": "payments",
+    "owner_role": "engineer"
+  },
+  {
+    "component": "agent desktop",
+    "aliases": ["agent desktop", "call notes", "disposition", "wrap-up", "wrap up", "after-call work"],
+    "description": "Agent-facing customer view and notes.",
+    "code": [],
+    "tests": null,
+    "config": [],
+    "log_pattern": "desktop",
+    "owner_role": "engineer"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "kind": "prd",
+    "title": "PRD-011 Collections dashboard v1",
+    "topic": "PRD-011",
+    "body": "Problem: ops managers had no same-day view of collections. Decisions: Total collected = sum of SETTLED payments for the business day (per BR-002); refresh nightly; visible to ops managers. Success metric: managers stop requesting manual end-of-day totals.",
+    "tags": ["dashboard", "total collected", "prd"]
+  },
+  {
+    "kind": "prd",
+    "title": "PRD-007 Call dispositions v2",
+    "topic": "PRD-007",
+    "body": "Problem: free-text outcomes made promise-to-pay tracking unreliable. Decisions: structured disposition codes mandatory before wrap-up ends; notes remain free text. Outcome: PTP capture rate up from 61% to 88%. Open issue noted: agents still spend significant wrap-up time typing notes.",
+    "tags": ["dialer", "dispositions", "notes", "wrap-up", "agents", "prd"]
+  }
+]
